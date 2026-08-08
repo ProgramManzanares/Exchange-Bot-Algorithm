@@ -1,7 +1,7 @@
 using System.Text.Json;
 using Exchanges.Models.DTOs.Binance;
 
-namespace Exchanges.Data.Clients;
+namespace Exchanges.Data.Clients.Binance;
 
 public class BinanceClient
 {
@@ -21,10 +21,6 @@ public class BinanceClient
         var json = await response.Content.ReadAsStringAsync();
 
         return JsonSerializer.Deserialize<ExchangeInfoResponse>(
-            json,
-            new JsonSerializerOptions
-            {
-                PropertyNameCaseInsensitive = true
-            });
+            json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
     }
 }

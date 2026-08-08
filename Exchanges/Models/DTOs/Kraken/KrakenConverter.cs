@@ -1,12 +1,11 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using Exchanges.Models.DTOs.Kraken;
 
-namespace Exchanges.Data.Clients.Kraken;
+namespace Exchanges.Models.DTOs.Kraken;
 
-public class KrakenConverter : JsonConverter<KrakenOrderBook>
+public class KrakenConverter : JsonConverter<KrakenOrderBookEntry>
 {
-    public override KrakenOrderBook Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+    public override KrakenOrderBookEntry Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
     {
         reader.Read();
         decimal price = decimal.Parse(reader.GetString()!);
@@ -14,8 +13,9 @@ public class KrakenConverter : JsonConverter<KrakenOrderBook>
         decimal volume = decimal.Parse(reader.GetString()!);
         reader.Read();
         long timestamp = reader.GetInt64();
+        reader.Read();
 
-        return new KrakenOrderBook
+        return new KrakenOrderBookEntry()
         {
             Price = price,
             Volume = volume,
@@ -23,12 +23,13 @@ public class KrakenConverter : JsonConverter<KrakenOrderBook>
         };
     }
 
-    public override void Write(Utf8JsonWriter writer, KrakenOrderBook value, JsonSerializerOptions options)
+    public override void Write(Utf8JsonWriter writer, KrakenOrderBookEntry value, JsonSerializerOptions options)
     {
         writer.WriteStartArray();
         writer.WriteStringValue(value.Price.ToString());
         writer.WriteStringValue(value.Volume.ToString());
         writer.WriteNumberValue(value.Timestamp);
         writer.WriteEndArray();
+        
     }
 }
