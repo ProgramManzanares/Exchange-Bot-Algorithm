@@ -1,16 +1,57 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges", "Exchanges\Exchanges.csproj", "{09F26976-076D-4976-89AE-74FEBEF2A54D}"
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6CD35742-9A60-44DE-8477-678B19407881}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges.Domain", "src\Exchanges.Domain\Exchanges.Domain.csproj", "{F79B6BDC-1885-4828-A395-6B957169F40E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges.Application", "src\Exchanges.Application\Exchanges.Application.csproj", "{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges.Infrastructure", "src\Exchanges.Infrastructure\Exchanges.Infrastructure.csproj", "{B22AF703-EEFC-4265-887D-24392005C213}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges.Presentation", "src\Exchanges.Presentation\Exchanges.Presentation.csproj", "{A562D28C-664F-4A7F-94D9-4B4EC54216F5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{EF85C525-3B99-4014-B9E5-667E59B8E532}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Exchanges.Application.Tests", "tests\Exchanges.Application.Tests\Exchanges.Application.Tests.csproj", "{A6FA16C4-182D-4D52-9B40-A0FDFE522E76}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{09F26976-076D-4976-89AE-74FEBEF2A54D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{09F26976-076D-4976-89AE-74FEBEF2A54D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{09F26976-076D-4976-89AE-74FEBEF2A54D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{09F26976-076D-4976-89AE-74FEBEF2A54D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F79B6BDC-1885-4828-A395-6B957169F40E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F79B6BDC-1885-4828-A395-6B957169F40E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F79B6BDC-1885-4828-A395-6B957169F40E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F79B6BDC-1885-4828-A395-6B957169F40E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B22AF703-EEFC-4265-887D-24392005C213}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B22AF703-EEFC-4265-887D-24392005C213}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B22AF703-EEFC-4265-887D-24392005C213}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B22AF703-EEFC-4265-887D-24392005C213}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A562D28C-664F-4A7F-94D9-4B4EC54216F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A562D28C-664F-4A7F-94D9-4B4EC54216F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A562D28C-664F-4A7F-94D9-4B4EC54216F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A562D28C-664F-4A7F-94D9-4B4EC54216F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6FA16C4-182D-4D52-9B40-A0FDFE522E76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6FA16C4-182D-4D52-9B40-A0FDFE522E76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6FA16C4-182D-4D52-9B40-A0FDFE522E76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6FA16C4-182D-4D52-9B40-A0FDFE522E76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F79B6BDC-1885-4828-A395-6B957169F40E} = {6CD35742-9A60-44DE-8477-678B19407881}
+		{98E827A4-A99F-48DA-BFC0-AC9BA49B6BFC} = {6CD35742-9A60-44DE-8477-678B19407881}
+		{B22AF703-EEFC-4265-887D-24392005C213} = {6CD35742-9A60-44DE-8477-678B19407881}
+		{A562D28C-664F-4A7F-94D9-4B4EC54216F5} = {6CD35742-9A60-44DE-8477-678B19407881}
+		{A6FA16C4-182D-4D52-9B40-A0FDFE522E76} = {EF85C525-3B99-4014-B9E5-667E59B8E532}
 	EndGlobalSection
 EndGlobal

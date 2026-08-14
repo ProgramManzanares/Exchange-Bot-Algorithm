@@ -1,0 +1,21 @@
+@Exchanges_HostAddress = http://localhost:5062
+
+GET {{Exchanges_HostAddress}}/api/health
+Accept: application/json
+
+###
+
+GET {{Exchanges_HostAddress}}/api/Binance/exchange-info
+Accept: application/json
+
+###
+
+GET {{Exchanges_HostAddress}}/api/Binance/BinanceOrderBook?symbol=BTCUSDT
+Accept: application/json
+
+###
+
+GET {{Exchanges_HostAddress}}/api/kraken/OrderBook
+Accept: application/json
+
+###
